@@ -1,0 +1,8 @@
+{
+  "name": "SuccessCorner Management System",
+  "description": "A comprehensive school management system with role-based access for Admins, Teachers, and Students, featuring CRUD operations for student and teacher records, message handling, and file uploads.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
